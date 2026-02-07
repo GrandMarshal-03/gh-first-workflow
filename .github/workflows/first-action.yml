@@ -1,0 +1,16 @@
+
+name: First Workflow
+
+## Define when this workflow will be triggered
+on: workflow_dispatch  #This event alow us to manually trigger or run this workflow
+
+## whats should be done by this workflow is defined 
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Greeting
+        run: echo "Hello World!"
+      - name: Print Goodbye
+        run: echo "GoodBye see you soon"
+
